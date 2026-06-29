@@ -1,0 +1,12 @@
+body{
+    background-color:rgb(4, 197, 245);
+}
+.nav{
+    color: chartreuse;
+    padding: auto 10px;
+    
+}
+video{
+
+    display: flex;
+}
