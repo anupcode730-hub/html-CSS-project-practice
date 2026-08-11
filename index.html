@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home pages</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- // header section -->
+    <header class="header" id="header">
+        <div class="logo-container">
+            <a href="home page.html">
+                <img src="msdulogo.jpeg" width="40px" height="40px">
+            </a>
+            <span class="logo-text">MSDU</span>
+        </div>
+
+        <nav class="navbar" id="navbar">
+            <a href="home page.html" class="navbar-link"> Home</a>
+            <a href="About.html" class="navbar-link">About</a>
+            <a href="media.html" class="navbar-link">Media</a>
+
+            <!-- login success -->
+            <a href="Login.html" class="navbar-link login-btn">Login</a>
+        </nav>
+
+        <!-- Hamberger(only for mobile) -->
+
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+
+
+    </header>
+
+
+    <hr>
+    <!-- //Hero section.. -->
+
+    <div class="grid">
+        <div class="hero-box">
+            <p> <strong>महाराजा सुहेल देव विश्वविद्यालय,</strong> आजमगढ़ की स्थापना उत्तर प्रदेश सरकार द्वारा अपने राजपत्र अधिसूचना
+                संख्या-1446/79-वी-1-19-1(के)-3-19, लखनऊ, दिनांक 5 अगस्त 2019 के माध्यम से की गई थी।<br> अधिसूचना
+                संख्या-610/सत्तर-1-2021-16 (74)2018 टीसी, लखनऊ,<strong> दिनांक 28 अप्रैल 2021 के अनुपालन में विश्वविद्यालय का
+                प्रथम शैक्षणिक सत्र 2021-2022 से प्रारम्भ किया गया।</strong> यह राज्य सरकार का विश्वविद्यालय है <br>जिसका आवासीय
+                परिसर आजमगढ़ में है और संबद्ध कॉलेज उत्तर प्रदेश के पूर्वी क्षेत्र में आजमगढ़ और मऊ के दो जिलों में फैले
+                हुए हैं।<br> इस विश्वविद्यालय के प्रारंभ होने तक उपरोक्त दोनों जिलों के संबद्ध महाविद्यालय वीर बहादुर सिंह
+                पूर्वाचल विश्वविद्यालय, जौनपुर से संबद्ध थे। <br><strong>वर्तमान में महाराजा सुहेल देव विश्वविद्यालय आजमगढ़ से 468
+                महाविद्यालय संबद्ध हैं</strong>,<br> जिनमें 14 अनुदानित अशासकीय महाविद्यालय, 4 राजकीय महाविद्यालय और 450
+                स्व-वित्तपोषित महाविद्यालय शामिल हैं।</p>
+        </div>
+        <div class="hero-img hero-box  box"> <img src="photo3.jpg" alt=""></div>
+
+    </div>
+
+    <br>
+    <!-- card section -->
+     <section  class="textmonial-section">
+        <h2 class="textmonial-heading">what our student say</h2>
+
+        <div class="textmonial-container">
+
+        <div class="textmonial-card">
+            <p> "I enjoy learning codinn like html css javascript and i improve day by day my coding journey"</p>
+            <h3>Anup Maurya</h3>
+        </div>
+
+        <div class="textmonial-card">
+            <p>"clean content brginner-friendly and easy to navigate.Highly recommanded "</p>
+            <h3>Manish Gupata</h3>
+        </div>
+
+        <div class="textmonial-card">
+            <p>"Amazing resource for anyone starting their web development journey "</p>
+            <h3>Ujjaval mishara</h3>
+        </div>
+
+        <div class="textmonial-card">
+            <p> i enjoy learning codinn like html css javascript</p>
+            <h3>Aditya vishavkarama</h3>
+        </div>
+
+        </div>
+     </section>
+
+
+    <!-- Gallary section -->
+    <div class="gallary-back">
+        <h2 style="text-align: center;">Gallary</h2>
+        <br>
+        <div class="grid">
+            <div class="Gallary-box"> <img src="masugardan.jpg" alt=""></div>
+            <div class="Gallary-box"> <img src="photo3.jpg" alt=""></div>
+            <div class="Gallary-box"> <img src="photo4.jpg" alt=""></div>
+            <div class="Gallary-box"> <img src="photo5.jpg" alt=""></div>
+        </div>
+
+    </div>
+    <!-- footer section  -->
+    <footer class="footer">
+        <hr>
+        <p class="footer-p"> @2026 |All Rights Reserved </p>
+
+        <div class="footer-headline">
+        <marquee direction="left">
+            <h3>welcome to my first html website creat only hmtl tags &nbsp;
+                Hi aap ko abhi website utani achi nahi lagi hogi i know but few month best improve</h3>
+        </marquee>
+        </div>
+    </footer>
+
+    <script>
+            //hamber Logic
+        const hmburger=document.getElementById("hamburger")
+        const navbar=document.getElementById("navbar")
+
+        hmburger.addEventListener("click",()=>{
+            navbar.classList.toggle("active");
+            hamburger.classList.toggle("open");
+        })
+
+            // SCROLL LOGIC
+        const herder=document.getElementById("header")
+        window.addEventListener("scroll",()=>{
+            if(window.scrollY>20){
+                header.classList.add("scrolled")
+
+            }
+            else{
+                    header.classList.removed("scrolled")
+            }
+        })
+    </script>
+
+</body>
+
+</html>

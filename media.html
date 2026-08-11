@@ -8,26 +8,33 @@
 </head>
 <body>
      <!-- // header section -->
-    <header>
-        <div>
-            <img src="msdulogo.jpeg" width="90px" alt="">
-            <span style="font-size: 40px;font-weight: 100;">Maharaja Suhel dev State Univercity</span>
-
+      <header class="header" id="header">
+        <div class="logo-container">
+            <a href="home page.html">
+                <img src="msdulogo.jpeg" width="40px" height="40px">
+            </a>
+            <span class="logo-text">MSDU</span>
         </div>
-        <nav class="nav" align="right" padding="10px" style="font-size: 25px;">
-            <a href="#">Home </a>|
 
-            <a href="./About.html">About</a>|
+        <nav class="navbar" id="navbar">
+            <a href="home page.html" class="navbar-link"> Home</a>
+            <a href="About.html" class="navbar-link">About</a>
+            <a href="media.html" class="navbar-link">Media</a>
 
-            <a href="./contact.html">contact</a>|
-
-            <a href="./Login.html">Login</a>|
-
-            <a href="./media.html">Media</a>|
-
+            <!-- login success -->
+            <a href="Login.html" class="navbar-link login-btn">Login</a>
         </nav>
+
+        <!-- Hamberger(only for mobile) -->
+
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
     </header>
-    
+
+
+        <hr>
+    <div class="media-container">
     <h1>1. simple video </h1>
     <video width="300" height="300" controls>
         <source src="WhatsApp.mp4 " type="video/mp4">
@@ -82,10 +89,44 @@
         <source src="song.mp3" loop type="audio/mp3">
     </audio>
 
+    </div>
+
+
 <!-- footer section  -->
-    <footer>
+       <footer class="footer">
         <hr>
-        <p align="center">MSDU 2026 addmisson start please rigistration now </p>
+        <p class="footer-p"> @2026 |All Rights Reserved </p>
+
+        <div class="footer-headline">
+        <marquee direction="left">
+            <h3>welcome to my first html website creat only hmtl tags &nbsp;
+                Hi aap ko abhi website utani achi nahi lagi hogi i know but few month best improve</h3>
+        </marquee>
+        </div>
     </footer>
+
+     <script>
+            //hamber Logic
+        const hmburger=document.getElementById("hamburger")
+        const navbar=document.getElementById("navbar")
+
+        hmburger.addEventListener("click",()=>{
+            navbar.classList.toggle("active");
+            hamburger.classList.toggle("open");
+        })
+
+            // SCROLL LOGIC
+        const herder=document.getElementById("header")
+        window.addEventListener("scroll",()=>{
+            if(window.scrollY>20){
+                header.classList.add("scrolled")
+
+            }
+            else{
+                    header.classList.removed("scrolled")
+            }
+        })
+    </script>
+
 </body>
 </html>
